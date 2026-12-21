@@ -1,12 +1,11 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import navbar from "./components/navbar";
-import home from "./pages/home";
-import about from "./pages/about";
-import skills from "./pages/Skills";
-import projects from "./pages/Projects";
-import contact from "./pages/contact";
-
+import Navbar from "./components/Navbar";
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Skills from "./pages/Skills";
+import Projects from "./pages/Projects";
+import Contact from "./pages/Contact";
 import "./App.css";
 
 function App() {
